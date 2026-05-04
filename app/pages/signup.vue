@@ -62,8 +62,8 @@ async function handleSignup() {
           </div>
           <UiCardTitle>Check your email</UiCardTitle>
           <UiCardDescription>
-            We've sent a verification link to <strong>{{ email }}</strong>.
-            Please check your inbox and click the link to activate your account.
+            We've sent an email to <strong>{{ email }}</strong>.
+            Please check your inbox and follow the instructions to continue.
           </UiCardDescription>
         </UiCardContent>
       </UiCard>

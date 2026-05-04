@@ -85,6 +85,39 @@ export async function sendVerificationEmail(
 }
 
 /**
+ * Send a notification when someone tries to sign up with an already-registered email.
+ * Includes a magic link for instant sign-in (the Slack/Notion pattern).
+ */
+export async function sendExistingAccountEmail(
+  email: string,
+  magicLinkToken: string,
+  name?: string | null,
+): Promise<void> {
+  const config = useRuntimeConfig()
+  const appUrl = config.public.appUrl as string
+  const magicLinkUrl = `${appUrl}/api/auth/magic-link/verify?token=${encodeURIComponent(magicLinkToken)}`
+  const displayName = name || email
+
+  await sendEmail({
+    to: email,
+    subject: 'Sign in to your existing account',
+    html: `
+      <div style="font-family: sans-serif; max-width: 480px; margin: 0 auto;">
+        <h2>You already have an account, ${displayName}!</h2>
+        <p>Someone (hopefully you) tried to create a new account with this email address, but an account already exists.</p>
+        <p>Click the button below to sign in instantly — no password needed.</p>
+        <a href="${magicLinkUrl}" style="display: inline-block; padding: 12px 24px; background: #6366f1; color: white; text-decoration: none; border-radius: 6px;">
+          Sign In Now
+        </a>
+        <p style="margin-top: 24px; color: #6b7280; font-size: 14px;">
+          This link expires in 15 minutes. If you did not attempt to create an account, you can safely ignore this email.
+        </p>
+      </div>
+    `,
+  })
+}
+
+/**
  * Send a magic link for passwordless sign-in.
  */
 export async function sendMagicLinkEmail(

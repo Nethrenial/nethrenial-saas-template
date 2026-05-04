@@ -1,0 +1,120 @@
+skills:
+  dotenv:
+    packageName: dotenv
+    version: 17.4.2
+    packages: "dotenv@17.4.2"
+    source: shipped
+    syncedAt: 2026-05-04
+    generator: skilld
+  dotenvx:
+    packageName: dotenv
+    version: 17.4.2
+    packages: "dotenv@17.4.2"
+    source: shipped
+    syncedAt: 2026-05-04
+    generator: skilld
+  vue-skilld:
+    packageName: vue
+    version: 3.5.33
+    repo: vuejs/core
+    source: "https://github.com/vuejs/core/tree/v3.5.33/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  tailwindcss-vite-skilld:
+    packageName: "@tailwindcss/vite"
+    version: 4.2.4
+    repo: tailwindlabs/tailwindcss
+    source: "https://github.com/tailwindlabs/tailwindcss/tree/v4.2.4/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  nuxt-auth-utils-skilld:
+    packageName: nuxt-auth-utils
+    version: 0.5.29
+    repo: atinux/nuxt-auth-utils
+    source: "ungh://atinux/nuxt-auth-utils"
+    syncedAt: 2026-05-04
+    generator: skilld
+  neondatabase-serverless-skilld:
+    packageName: "@neondatabase/serverless"
+    version: 1.1.0
+    repo: neondatabase/serverless
+    source: "https://neon.com/llms.txt"
+    syncedAt: 2026-05-04
+    generator: skilld
+  vueuse-nuxt-skilld:
+    packageName: "@vueuse/nuxt"
+    version: 14.3.0
+    repo: vueuse/vueuse
+    source: "https://github.com/vueuse/vueuse/tree/v14.3.0/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  drizzle-orm-skilld:
+    packageName: drizzle-orm
+    version: 0.45.2
+    repo: drizzle-team/drizzle-orm
+    source: "https://orm.drizzle.team/**"
+    syncedAt: 2026-05-04
+    generator: skilld
+  shadcn-nuxt-skilld:
+    packageName: shadcn-nuxt
+    version: 2.6.2
+    repo: unovue/shadcn-vue
+    source: "https://github.com/unovue/shadcn-vue/tree/v2.6.2/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  nuxt-skilld:
+    packageName: nuxt
+    version: 4.4.4
+    repo: nuxt/nuxt
+    source: "https://github.com/nuxt/nuxt/tree/v4.4.4/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  shadcn-vue-skilld:
+    packageName: shadcn-vue
+    version: 2.6.2
+    repo: unovue/shadcn-vue
+    source: "https://github.com/unovue/shadcn-vue/tree/v2.6.2/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  reka-ui-skilld:
+    packageName: reka-ui
+    version: 2.9.6
+    repo: unovue/reka-ui
+    source: "https://github.com/unovue/reka-ui/tree/v2.9.6/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  tailwind-merge-skilld:
+    packageName: tailwind-merge
+    version: 3.5.0
+    repo: dcastil/tailwind-merge
+    source: "https://github.com/dcastil/tailwind-merge/tree/v3.5.0/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  tailwindcss-skilld:
+    packageName: tailwindcss
+    version: 4.2.4
+    repo: tailwindlabs/tailwindcss
+    source: "ungh://tailwindlabs/tailwindcss/packages/tailwindcss@main"
+    syncedAt: 2026-05-04
+    generator: skilld
+  drizzle-kit-skilld:
+    packageName: drizzle-kit
+    version: 0.31.10
+    repo: drizzle-team/drizzle-orm
+    source: "https://orm.drizzle.team/**"
+    syncedAt: 2026-05-04
+    generator: skilld
+  vue-router-skilld:
+    packageName: vue-router
+    version: 5.0.6
+    repo: vuejs/router
+    source: "https://github.com/vuejs/router/tree/v5.0.6/docs"
+    syncedAt: 2026-05-04
+    generator: skilld
+  tw-animate-css-skilld:
+    packageName: tw-animate-css
+    version: 1.4.0
+    repo: Wombosvideo/tw-animate-css
+    source: "https://github.com/Wombosvideo/tw-animate-css/tree/v1.4.0/docs"
+    syncedAt: 2026-05-04
+    generator: skilld

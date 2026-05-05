@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+definePageMeta({
+  layout: 'auth1',
+})
 
 const route = useRoute()
 const token = (route.query.token as string) || ''
@@ -36,8 +38,7 @@ async function handleLinkAccounts() {
 </script>
 
 <template>
-  <div class="min-h-screen flex items-center justify-center px-4 py-12">
-    <UiCard class="w-full max-w-md">
+  <UiCard class="w-full">
       <UiCardContent class="pt-6 text-center space-y-4">
         <!-- Confirmation -->
         <template v-if="status === 'confirm'">
@@ -93,5 +94,4 @@ async function handleLinkAccounts() {
         </template>
       </UiCardContent>
     </UiCard>
-  </div>
 </template>

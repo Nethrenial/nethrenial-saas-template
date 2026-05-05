@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     // Public (exposed to client)
     public: {
       appUrl: process.env.NUXT_APP_URL || 'http://localhost:3000',
+      /** Brand name used across the app — change via NUXT_PUBLIC_APP_NAME */
+      appName: process.env.NUXT_PUBLIC_APP_NAME || 'Stetch',
+      /** Auth page layout style — 'auth1' (centered card) or 'auth2' (split screen) */
+      authLayout: (process.env.NUXT_PUBLIC_AUTH_LAYOUT as 'auth1' | 'auth2') || 'auth2',
     },
     // Private (server only)
     oauth: {

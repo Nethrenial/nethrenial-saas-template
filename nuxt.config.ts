@@ -65,6 +65,7 @@ export default defineNuxtConfig({
         'reka-ui',
         'clsx',
         'tailwind-merge',
+        'lucide-vue-next',
       ]
     }
   },

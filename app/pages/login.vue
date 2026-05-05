@@ -1,11 +1,10 @@
 <script setup lang="ts">
-const config = useRuntimeConfig()
 
 definePageMeta({
   middleware: ['guest'],
+  layout: 'auth2'
 })
 
-setPageLayout(config.public.authLayout as 'auth1' | 'auth2')
 </script>
 
 <template>

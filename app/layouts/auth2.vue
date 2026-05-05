@@ -6,7 +6,7 @@ const config = useRuntimeConfig()
   <div class="min-h-screen flex flex-col lg:flex-row">
     <!-- Left panel: branding -->
     <div class="relative hidden lg:flex lg:w-1/2 bg-muted/50 items-center justify-center p-12">
-      <div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-primary/5" />
+      <div class="absolute inset-0 bg-linear-to-br from-primary/10 via-transparent to-primary/5" />
       <div class="relative max-w-md space-y-6">
         <NuxtLink to="/" class="inline-block text-2xl font-bold tracking-tight">
           {{ config.public.appName }}
